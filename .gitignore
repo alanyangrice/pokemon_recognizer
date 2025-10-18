@@ -1,0 +1,19 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Data and artifacts (keep repo lightweight)
+image_dataset/
+cnn_model_checkpoints/
+*.pth
+transformed_dataset.csv
